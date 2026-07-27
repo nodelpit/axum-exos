@@ -3,4 +3,14 @@ name = "axum-exos"
 version = "0.1.0"
 edition = "2024"
 
-[dependencies]
+[workspace]
+resolver = "3"
+members = ["hello_router"]
+
+[workspace.dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# helpers de test
+tower = { version = "0.5", features = ["util"] }
