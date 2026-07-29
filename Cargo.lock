@@ -624,6 +624,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "json_rejections"
+version = "0.1.0"
+dependencies = [
+ "axum",
+ "axum-test",
+ "serde",
+ "serde_json",
+ "tokio",
+ "tower",
+]
+
+[[package]]
 name = "libc"
 version = "0.2.189"
 source = "registry+https://github.com/rust-lang/crates.io-index"

@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["hello_router", "path_query"]
+members = ["hello_router", "json_rejections", "path_query"]
 
 [workspace.dependencies]
 axum = "0.8"
