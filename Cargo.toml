@@ -1,9 +1,16 @@
 [workspace]
 resolver = "3"
-members = ["crud_errors","hello_router", "json_rejections", "path_query", "shared_state"]
+members = [
+    "crud_errors",
+    "extractor_order",
+    "hello_router",
+    "json_rejections",
+    "path_query",
+    "shared_state",
+]
 
 [workspace.dependencies]
-axum = "0.8"
+axum = { version = "0.8", features = ["macros"] }
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "net"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
