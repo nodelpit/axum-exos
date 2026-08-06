@@ -42,7 +42,9 @@ async fn create_item(
     Json(payload): Json<CreateItem>,
 ) -> Result<(StatusCode, Json<Item>), AppError> {
     if payload.name.trim().is_empty() {
-        return Err(AppError::Validation("Le nom ne doit pas etre vide !".into()));
+        return Err(AppError::Validation(
+            "Le nom ne doit pas etre vide !".into(),
+        ));
     }
 
     let item = state.create(payload.name);
@@ -69,7 +71,9 @@ async fn update_item(
     Json(payload): Json<CreateItem>,
 ) -> Result<Json<Item>, AppError> {
     if payload.name.trim().is_empty() {
-        return Err(AppError::Validation("Le nom ne doit pas etre vide !".into()));
+        return Err(AppError::Validation(
+            "Le nom ne doit pas etre vide !".into(),
+        ));
     }
 
     state
