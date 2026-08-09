@@ -227,6 +227,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "custom_extractor"
+version = "0.1.0"
+dependencies = [
+ "axum",
+ "axum-test",
+ "serde",
+ "serde_json",
+ "tokio",
+ "tower",
+]
+
+[[package]]
 name = "deranged"
 version = "0.5.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"

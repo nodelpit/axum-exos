@@ -1,7 +1,7 @@
 [workspace]
 resolver = "3"
 members = [
-    "crud_errors",
+    "crud_errors", "custom_extractor",
     "extractor_order",
     "hello_router",
     "json_rejections",
