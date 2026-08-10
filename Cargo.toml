@@ -4,7 +4,7 @@ members = [
     "crud_errors", "custom_extractor",
     "extractor_order",
     "hello_router",
-    "json_rejections",
+    "json_rejections", "middleware",
     "path_query",
     "shared_state",
 ]
