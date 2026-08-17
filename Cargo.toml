@@ -6,7 +6,7 @@ members = [
     "hello_router",
     "json_rejections", "middleware",
     "path_query",
-    "shared_state",
+    "shared_state", "substates_nesting",
 ]
 
 [workspace.dependencies]
